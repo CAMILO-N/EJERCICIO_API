@@ -1,0 +1,92 @@
+﻿@model IList<ApiRestRandomUser.Models.User>
+
+@{
+    ViewBag.Title = "Simulador de Usuarios";
+}
+
+<style>
+    .users-container {
+        margin-top: 20px;
+        padding: 20px;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .actions {
+        margin-bottom: 20px;
+        text-align: right;
+    }
+
+    .user-card {
+        background: #ffffff;
+        border-radius: 12px;
+        padding: 15px;
+        margin: 12px 0;
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .user-info h4 {
+        margin: 0;
+        color: #1b75d1;
+        font-weight: 700;
+    }
+
+    .user-info p {
+        margin: 2px 0;
+        color: #444;
+    }
+
+    .btn-delete {
+        background: #e63946;
+        color: white;
+        border: none;
+        padding: 6px 12px;
+        border-radius: 6px;
+        text-decoration: none;
+    }
+
+    .btn-add {
+        background: #1b75d1;
+        color: white;
+        padding: 10px 18px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+        .btn-add:hover {
+            background: #155fa8;
+        }
+</style>
+
+
+<div class="users-container">
+
+    <div class="actions">
+        <a href="@Url.Action("Agregar","RandomUser")" class="btn-add">Agregar Usuario</a>
+    </div>
+
+    @for (int i = 0; i < Model.Count; i++)
+    {
+        var u = Model[i];
+
+        <div class="user-card">
+            <img src="@u.picture.large" width="80" height="80" style="border-radius:50%;" />
+
+            <div class="user-info">
+                <h4>@($"{u.name.first} {u.name.last}")</h4>
+                <p>Género: @u.gender</p>
+                <p>País: @u.location.country</p>
+                <p>Ciudad: @u.location.city</p>
+                <p>Email: @u.email</p>
+            </div>
+
+            <div style="margin-left:auto;">
+                <a href="@Url.Action("Borrar","RandomUser", new { id = i })"
+                   class="btn-delete">Eliminar</a>
+            </div>
+        </div>
+    }
+</div>

@@ -1,0 +1,117 @@
+﻿@{
+    ViewBag.Title = "Taller Semana 6";
+}
+
+<style>
+    body {
+        background: #f7faff;
+        font-family: 'Segoe UI', sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    .section {
+        width: 100%;
+        padding: 35px 20px; /* Compactado */
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .block {
+        background: white;
+        width: 85%;
+        max-width: 1100px;
+        padding: 40px; /* Compactado */
+        border-radius: 15px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+
+    h1, h2 {
+        color: #1b75d1;
+        margin-bottom: 15px;
+        font-weight: 700;
+    }
+
+    p {
+        font-size: 18px;
+        color: #444;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .team-box {
+        background: #e8f3ff;
+        padding: 20px;
+        border-radius: 12px;
+        margin-top: 15px;
+        font-size: 18px;
+        color: #333;
+    }
+
+    .btn-api {
+        margin-top: 25px;
+        display: inline-block;
+        padding: 12px 35px;
+        background: #1b75d1;
+        color: white;
+        font-size: 19px;
+        border-radius: 10px;
+        text-decoration: none;
+        transition: 0.2s ease;
+    }
+
+        .btn-api:hover {
+            background: #155fa8;
+            transform: translateY(-3px);
+        }
+</style>
+
+
+
+<!-- BLOQUE 1: TÍTULO -->
+<div class="section">
+    <div class="block">
+        <h1>Taller Semana 6</h1>
+        <h2>Consumo de APIs en ASP.NET MVC</h2>
+
+        <p>
+            Este proyecto desarrolla el consumo de una API pública utilizando el framework ASP.NET MVC.
+            Para este taller se implementó una solicitud HTTP GET hacia la API RandomUser, la cual proporciona
+            información aleatoria de usuarios sin requerir autenticación o API Key, permitiendo un acceso directo
+            mediante solicitudes HTTP.
+        </p>
+    </div>
+</div>
+
+
+<!-- BLOQUE 2: DESCRIPCIÓN -->
+<div class="section">
+    <div class="block">
+        <h2>Descripción del Trabajo</h2>
+
+        <p>
+            El ejercicio consiste en integrar una API externa dentro de una aplicación MVC utilizando la clase HttpClient.
+            La API seleccionada, RandomUser API, es completamente abierta y de uso libre, lo cual facilita su consumo directo
+            y permite enfocarse en el proceso de solicitud, deserialización y visualización de los datos recibidos.
+        </p>
+
+        <a href="/RandomUser" class="btn-api">Ir a la página de la API</a>
+    </div>
+</div>
+
+
+<!-- BLOQUE 3: INTEGRANTES -->
+<div class="section">
+    <div class="block">
+        <h2>Integrantes</h2>
+
+        <div class="team-box">
+            Camila Silva<br />
+            Joel Chico<br />
+            Sebastián Rubio<br />
+            Ricardo Piñango<br />
+            Camilo Nuñez
+        </div>
+    </div>
+</div>
